@@ -1,0 +1,316 @@
+/* Header.css - Sea Blue to Royal Blue Gradient Aesthetic */
+
+.main-header {
+    /* Sea Blue to Royal Blue Gradient */
+    background: linear-gradient(to right, #1E90FF, #0066CC, #0047AB); /* Sea Blue, Royal Blue, Deep Royal Blue */
+    box-shadow: 0 10px 15px -3px rgba(30, 144, 255, 0.3), 0 4px 6px -2px rgba(30, 144, 255, 0.2);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 50;
+    backdrop-filter: blur(10px);
+}
+
+.header-container {
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo-wrapper {
+    flex-shrink: 0;
+}
+
+.header-logo-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.header-logo-link:hover {
+    transform: scale(1.05);
+}
+
+.logo-image {
+    border-radius: 9999px;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.header-logo-link:hover .logo-image {
+    border-color: #87CEEB;
+    box-shadow: 0 4px 12px rgba(135, 206, 235, 0.5);
+}
+
+.logo-text {
+    font-size: 1.75rem;
+    font-weight: 700;
+    background: linear-gradient(to right, #FFFFFF, #E6F3FF, #87CEEB);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-family: 'Inter', sans-serif;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.desktop-nav {
+    display: none;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-link {
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 1.125rem;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.nav-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.3);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.nav-link.active {
+    background: linear-gradient(135deg, #87CEEB, #1E90FF);
+    color: #FFFFFF;
+    font-weight: 700;
+    box-shadow: 0 4px 15px rgba(30, 144, 255, 0.4);
+    border-color: #FFFFFF;
+}
+
+.language-select-wrapper {
+    margin-left: 1.5rem;
+}
+
+.language-select {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #FFFFFF;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    outline: none;
+    transition: all 0.3s ease;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.language-select:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.language-select:focus {
+    border-color: #87CEEB;
+    box-shadow: 0 0 0 2px rgba(135, 206, 235, 0.5);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.language-select option {
+    background: #1E90FF;
+    color: #FFFFFF;
+    border: none;
+}
+
+.mobile-menu-controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.mobile-language-select {
+    margin-right: 0;
+}
+
+.mobile-menu-button {
+    color: #FFFFFF;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 0.5rem;
+    outline: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.mobile-menu-button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: scale(1.05);
+}
+
+.menu-icon {
+    width: 2rem;
+    height: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.mobile-menu-button:hover .menu-icon {
+    transform: rotate(90deg);
+}
+
+.mobile-nav {
+    display: block;
+    background: linear-gradient(135deg, #1E90FF, #0066CC);
+    padding: 1rem 0;
+    box-shadow: 0 4px 15px rgba(30, 144, 255, 0.3);
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.mobile-nav-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 1.25rem;
+}
+
+.mobile-nav-list .nav-link {
+    width: 80%;
+    text-align: center;
+    padding: 1rem 1.5rem;
+    font-size: 1.25rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.mobile-nav-list .nav-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateX(5px);
+}
+
+.mobile-nav-list .nav-link.active {
+    background: linear-gradient(135deg, #87CEEB, #1E90FF);
+    border-color: #FFFFFF;
+}
+
+/* Additional decorative elements */
+.main-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #87CEEB, #FFFFFF, #87CEEB);
+}
+
+/* User profile section in header */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #FFFFFF;
+    margin-left: 1.5rem;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.user-profile:hover .user-avatar {
+    border-color: rgba(255, 255, 255, 0.6);
+    transform: scale(1.1);
+}
+
+.user-name {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Notification badge */
+.notification-badge {
+    position: relative;
+}
+
+.notification-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: linear-gradient(135deg, #FF6B6B, #FF4757);
+    color: #FFFFFF;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    box-shadow: 0 2px 6px rgba(255, 107, 107, 0.4);
+}
+
+@media (min-width: 768px) {
+    .desktop-nav {
+        display: block;
+    }
+    .mobile-menu-controls {
+        display: none;
+    }
+    .mobile-nav {
+        display: none;
+    }
+    
+    .header-container {
+        padding: 1rem 2rem;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .logo-text {
+        font-size: 1.5rem;
+    }
+    
+    .nav-link {
+        font-size: 1rem;
+        padding: 0.75rem 1rem;
+    }
+    
+    .language-select-wrapper {
+        margin-left: 1rem;
+    }
+    
+    .user-profile {
+        margin-left: 1rem;
+    }
+}
+
+/* Scroll behavior for header */
+.main-header.scrolled {
+    background: linear-gradient(to right, #0066CC, #0047AB, #003366);
+    box-shadow: 0 8px 25px rgba(0, 102, 204, 0.4);
+}

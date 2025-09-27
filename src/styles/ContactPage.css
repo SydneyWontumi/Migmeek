@@ -1,0 +1,381 @@
+/* ContactPage.css - Professional White and Sea Blue Aesthetic */
+
+.section-title-contact {
+    font-size: 2.25rem;
+    font-weight: 700;
+    text-align: center;
+    color: #1E90FF; /* Sea Blue for main titles */
+    margin-bottom: 3rem;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+}
+
+.section-title-contact::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(to right, #1E90FF, #87CEEB, #1E90FF);
+    border-radius: 2px;
+}
+
+.contact-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+@media (min-width: 1024px) {
+    .contact-grid {
+        flex-direction: row;
+        gap: 3rem;
+        justify-content: center;
+        align-items: flex-start;
+    }
+}
+
+.contact-info-card,
+.booking-form-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #FFFFFF 0%, #F0F8FF 50%, #E6F3FF 100%);
+    padding: 2.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 25px rgba(30, 144, 255, 0.15);
+    border: 1px solid #87CEEB;
+    color: #2F4F4F; /* Dark slate grey for text */
+}
+
+@media (min-width: 1024px) {
+    .contact-info-card,
+    .booking-form-card {
+        width: calc(50% - 1.5rem);
+        text-align: left;
+    }
+    .contact-info-card {
+        align-items: flex-start;
+    }
+}
+
+.contact-info-title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #0066CC; /* Royal Blue for contact info titles */
+    margin-bottom: 1.5rem;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+}
+
+.contact-info-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(to right, #1E90FF, #87CEEB);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: 1.3rem;
+    color: #2F4F4F;
+    font-weight: 600;
+}
+
+.contact-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(30, 144, 255, 0.05);
+    border-radius: 0.5rem;
+    border-left: 4px solid #1E90FF;
+    transition: all 0.3s ease;
+}
+
+.contact-detail-item:hover {
+    background: rgba(30, 144, 255, 0.1);
+    transform: translateX(5px);
+}
+
+.contact-detail-icon {
+    color: #1E90FF;
+    font-size: 1.5rem;
+    min-width: 30px;
+}
+
+.contact-details strong {
+    font-weight: 700;
+    color: #1E90FF;
+}
+
+.social-links-contact {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    justify-content: center;
+}
+
+@media (min-width: 1024px) {
+    .social-links-contact {
+        justify-content: flex-start;
+    }
+}
+
+.social-link-contact {
+    transition: all 0.3s ease;
+    color: #1E90FF;
+    background: rgba(30, 144, 255, 0.1);
+    border-radius: 50%;
+    padding: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-link-contact:hover {
+    transform: scale(1.15) translateY(-2px);
+    color: #FFFFFF;
+    background: linear-gradient(135deg, #1E90FF, #0066CC);
+    box-shadow: 0 4px 15px rgba(30, 144, 255, 0.3);
+}
+
+.social-icon-contact {
+    border-radius: 9999px;
+    border: 2px solid rgba(30, 144, 255, 0.3);
+    padding: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.social-link-contact:hover .social-icon-contact {
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.booking-form-title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #0066CC;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+}
+
+.booking-form-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 2px;
+    background: linear-gradient(to right, #1E90FF, #87CEEB);
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-label {
+    display: block;
+    color: #2F4F4F;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #E6F3FF;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    color: #2F4F4F;
+    background: #FFFFFF;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(30, 144, 255, 0.1);
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+    outline: none;
+    border-color: #1E90FF;
+    box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.2);
+    background: #F8FBFF;
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.date-time-group {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+    .date-time-group {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #1E90FF, #0066CC);
+    color: white;
+    border: none;
+    padding: 1.25rem 2rem;
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(30, 144, 255, 0.3);
+    margin-top: 1rem;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #0066CC, #1E90FF);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(30, 144, 255, 0.4);
+}
+
+.submit-btn:disabled {
+    background: #94A3B8;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.message-box {
+    padding: 1.25rem;
+    border-radius: 0.5rem;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.message-box.success {
+    background: linear-gradient(135deg, #51CF66, #40C057);
+    border-left: 4px solid #2F9E44;
+}
+
+.message-box.error {
+    background: linear-gradient(135deg, #FF6B6B, #FF4757);
+    border-left: 4px solid #E03131;
+}
+
+.full-width-btn {
+    width: 100%;
+}
+
+/* Contact methods grid */
+.contact-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.contact-method {
+    background: linear-gradient(135deg, #FFFFFF, #F8FBFF);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    text-align: center;
+    border: 1px solid #E6F3FF;
+    transition: all 0.3s ease;
+}
+
+.contact-method:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(30, 144, 255, 0.15);
+    border-color: #1E90FF;
+}
+
+.contact-method-icon {
+    font-size: 2.5rem;
+    color: #1E90FF;
+    margin-bottom: 1rem;
+}
+
+.contact-method-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #0066CC;
+    margin-bottom: 0.5rem;
+}
+
+.contact-method-desc {
+    color: #2F4F4F;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .contact-info-card,
+    .booking-form-card {
+        padding: 1.5rem;
+    }
+    
+    .section-title-contact {
+        font-size: 1.875rem;
+    }
+    
+    .contact-info-title,
+    .booking-form-title {
+        font-size: 1.5rem;
+    }
+    
+    .contact-details {
+        font-size: 1.1rem;
+    }
+    
+    .social-links-contact {
+        justify-content: center;
+    }
+}
+
+/* Loading animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.contact-info-card,
+.booking-form-card {
+    animation: fadeIn 0.6s ease-out;
+}

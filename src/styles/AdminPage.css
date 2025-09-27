@@ -1,0 +1,242 @@
+/* AdminPage.css - White to Sea Blue Gradient Aesthetic */
+
+.admin-page-loading {
+    text-align: center; /* text-center */
+    color: #2F4F4F; /* Dark slate grey */
+}
+
+.admin-panel-title {
+    font-size: 2.25rem; /* text-4xl */
+    font-weight: 700; /* font-bold */
+    text-align: center; /* text-center */
+    color: #1E3A8A; /* Dark blue for main title */
+    margin-bottom: 3rem; /* mb-12 */
+    font-family: 'Inter', sans-serif;
+}
+
+.admin-user-info {
+    text-align: center; /* text-center */
+    color: #4682B4; /* Steel blue for user info */
+    margin-bottom: 2rem; /* mb-8 */
+    font-size: 1.125rem;
+}
+
+.error-box {
+    background-color: #FFE4E6; /* Light red background */
+    border: 1px solid #FECACA; /* Light red border */
+    color: #DC2626; /* Dark red text */
+    padding: 1rem; /* px-4 py-3 */
+    border-radius: 0.5rem; /* rounded-lg */
+    position: relative; /* relative */
+    margin-bottom: 1rem; /* mb-4 */
+}
+
+.error-message-text {
+    display: block; /* block */
+}
+
+.admin-form-card {
+    margin-bottom: 3rem; /* mb-12 */
+    background: linear-gradient(135deg, #FFFFFF 0%, #F0F8FF 50%, #E6F3FF 100%);
+    padding: 2rem;
+    border-radius: 0.75rem;
+    border: 1px solid #87CEEB;
+    box-shadow: 0 4px 6px rgba(30, 144, 255, 0.1);
+}
+
+.admin-form-title {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 600; /* font-semibold */
+    color: #1E90FF; /* Sea blue for form titles */
+    margin-bottom: 1.5rem; /* mb-6 */
+    text-align: center; /* text-center */
+    font-family: 'Inter', sans-serif;
+}
+
+.admin-form {
+    display: flex; /* flex */
+    flex-direction: column; /* flex-col */
+    gap: 1.5rem; /* space-y-6 */
+}
+
+.admin-form-actions {
+    display: flex; /* flex */
+    justify-content: flex-end; /* justify-end */
+    gap: 1rem; /* space-x-4 */
+}
+
+.btn-cancel {
+    background-color: #94A3B8; /* Medium grey-blue */
+    color: white; /* text-white */
+    font-weight: 600; /* font-semibold */
+    padding: 0.5rem 1.5rem; /* py-2 px-6 */
+    border-radius: 9999px; /* rounded-full */
+    box-shadow: 0 4px 6px rgba(148, 163, 184, 0.2);
+    transition: all 0.3s ease; /* transition duration-300 */
+}
+
+.btn-cancel:hover {
+    background-color: #64748B; /* Darker grey-blue */
+    transform: translateY(-1px);
+}
+
+.admin-list-card {
+    background: linear-gradient(135deg, #FFFFFF 0%, #F0F8FF 50%, #E6F3FF 100%);
+    padding: 2rem;
+    border-radius: 0.75rem;
+    border: 1px solid #87CEEB;
+    box-shadow: 0 4px 6px rgba(30, 144, 255, 0.1);
+    margin-bottom: 2rem;
+}
+
+.admin-list-title {
+    font-size: 1.875rem; /* text-3xl */
+    font-weight: 600; /* font-semibold */
+    color: #1E90FF; /* Sea blue for list titles */
+    margin-bottom: 1.5rem; /* mb-6 */
+    text-align: center; /* text-center */
+    font-family: 'Inter', sans-serif;
+}
+
+.admin-loading-text, .admin-no-services-text {
+    text-align: center; /* text-center */
+    color: #4682B4; /* Steel blue for text */
+}
+
+.admin-table-responsive {
+    overflow-x: auto; /* overflow-x-auto */
+}
+
+.admin-table {
+    min-width: 100%; /* min-w-full */
+    background-color: white; /* bg-white */
+    border-radius: 0.5rem; /* rounded-lg */
+    overflow: hidden; /* overflow-hidden */
+    border-collapse: collapse; /* For clean table borders */
+    border: 1px solid #E2E8F0;
+}
+
+.admin-table thead {
+    background: linear-gradient(135deg, #1E90FF 0%, #4682B4 100%); /* Sea blue gradient */
+}
+
+.admin-table th {
+    padding: 0.75rem 1rem; /* py-3 px-4 */
+    text-align: left; /* text-left */
+    font-size: 0.875rem; /* text-sm */
+    font-weight: 600; /* font-semibold */
+    color: white; /* White text for headers */
+    text-transform: uppercase; /* uppercase */
+}
+
+.admin-table tbody tr {
+    border-bottom: 1px solid #E2E8F0; /* border-b border-gray-200 */
+}
+
+.admin-table tbody tr:last-child {
+    border-bottom: none; /* last:border-b-0 */
+}
+
+.admin-table tbody tr:hover {
+    background-color: #F0F8FF; /* Light sea blue hover */
+}
+
+.admin-table td {
+    padding: 0.75rem 1rem; /* py-3 px-4 */
+    color: #2F4F4F; /* Dark slate grey for text */
+}
+
+.admin-service-icon {
+    width: 2.5rem; /* w-10 */
+    height: 2.5rem; /* h-10 */
+    border-radius: 9999px; /* rounded-full */
+    object-fit: cover; /* object-cover */
+    border: 2px solid #1E90FF;
+}
+
+.admin-table td button {
+    margin-right: 0.5rem; /* space-x-2 */
+}
+
+.btn-edit {
+    background: linear-gradient(135deg, #1E90FF 0%, #4682B4 100%); /* Sea blue gradient */
+    color: white; /* text-white */
+    font-size: 0.75rem; /* text-xs */
+    font-weight: 600; /* font-semibold */
+    padding: 0.375rem 1rem; /* Slightly larger padding */
+    border-radius: 9999px; /* rounded-full */
+    transition: all 0.3s ease; /* transition duration-300 */
+    border: none;
+    cursor: pointer;
+}
+
+.btn-edit:hover {
+    background: linear-gradient(135deg, #4682B4 0%, #1E90FF 100%); /* Reverse gradient on hover */
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(30, 144, 255, 0.3);
+}
+
+.btn-delete {
+    background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%); /* Red gradient */
+    color: white; /* text-white */
+    font-size: 0.75rem; /* text-xs */
+    font-weight: 600; /* font-semibold */
+    padding: 0.375rem 1rem; /* Slightly larger padding */
+    border-radius: 9999px; /* rounded-full */
+    transition: all 0.3s ease; /* transition duration-300 */
+    border: none;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background: linear-gradient(135deg, #DC2626 0%, #EF4444 100%); /* Reverse gradient on hover */
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(239, 68, 68, 0.3);
+}
+
+/* Additional styles for form elements to match the theme */
+.admin-form input,
+.admin-form textarea,
+.admin-form select {
+    border: 1px solid #87CEEB;
+    border-radius: 0.375rem;
+    padding: 0.5rem 0.75rem;
+    color: #2F4F4F;
+    background-color: white;
+}
+
+.admin-form input:focus,
+.admin-form textarea:focus,
+.admin-form select:focus {
+    outline: none;
+    border-color: #1E90FF;
+    box-shadow: 0 0 0 3px rgba(30, 144, 255, 0.1);
+}
+
+/* Success message styling */
+.success-box {
+    background-color: #DCFCE7; /* Light green background */
+    border: 1px solid #BBF7D0; /* Light green border */
+    color: #16A34A; /* Dark green text */
+    padding: 1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .admin-form-actions {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .admin-form-actions button {
+        width: 100%;
+    }
+    
+    .admin-table th,
+    .admin-table td {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+    }
+}
